@@ -1,17 +1,17 @@
 {
- "rev": 76,
- "updated": 1796181742840,
+ "rev": 91,
+ "updated": 1796197160843,
  "sections": {
   "innovation": {
    "projects": [
     {
      "id": "p1",
-     "title_ar": "مثال — مشروع ابتكاري",
-     "title_en": "Example — Innovation Project",
-     "desc_ar": "اكتبي هنا نبذة عن المشروع: الفكرة، المشكلة التي يعالجها، وأثره. استبدلي الصورة من زر التحرير.",
+     "title_ar": "عين الأمان",
+     "title_en": "Safety Eye",
+     "desc_ar": "نظام ذكي يوظف الذكاء الاصطناعي والحساسات لرصد المخاطر والحوادث، وإرسال بلاغات فورية للجهات المختصة، بهدف تعزيز السلامة وحماية الأرواح والممتلكات.",
      "desc_en": "Enter a description of the project here: the idea, the problem it addresses, and its impact. Replace the image using the edit button.",
-     "date": "2026-11-01",
-     "img": "",
+     "date": "2025-11-10",
+     "img": "images/d6ae73cbe514a11f24073acc56e2917f.jpg",
      "_src": {
       "title": "مثال — مشروع ابتكاري",
       "desc": "اكتبي هنا نبذة عن المشروع: الفكرة، المشكلة التي يعالجها، وأثره. استبدلي الصورة من زر التحرير."
@@ -58,7 +58,7 @@
    "title_ar": "قاعة تكنولوجيا التعليم",
    "title_en": "Educational Technology Hall",
    "desc_ar": "قاعة مجهّزة بأحدث التقنيات التعليمية، تُقام فيها الورش والبرامج التدريبية في مجالات التعليم الرقمي والذكاء الاصطناعي، وتتيح للطلبة والمعلمين تجربة أدوات التعلم الحديثة كنظارات الواقع الافتراضي والطباعة ثلاثية الأبعاد، في بيئة تفاعلية تحفّز الإبداع والتعلم بالممارسة.",
-   "capacity": "30",
+   "capacity": "33",
    "feat_ar": "حواسيب، شاشة عرض تفاعلية، مايكروفون",
    "img": "images/2639f3bd5ad313a9c564afca86ad76f2.jpg",
    "desc_en": "A hall equipped with the latest educational technologies, hosting workshops and training programs in the fields of digital education and artificial intelligence. It allows students and teachers to experience modern learning tools such as virtual reality headsets and 3D printing, in an interactive environment that stimulates creativity and learning by doing.",
@@ -135,7 +135,7 @@
    "desc_ar": "قاعة استقبال مخصّصة لكبار الضيوف والزوار الرسميين (VIP)، تتميّز بتصميم أنيق وأجواء هادئة، وتُستخدم لاستقبال الوفود وعقد الاجتماعات واللقاءات الرسمية وتوقيع مذكرات التعاون، بما يعكس الصورة المشرّفة لمركز البريمي للعلوم والابتكار.",
    "capacity": "8",
    "feat_ar": "شاشة عرض تفاعلية",
-   "img": "",
+   "img": "images/9ebe6deb4d324aa3b5ddc76c69bfeb82.jpg",
    "desc_en": "A reception hall reserved for distinguished guests and official visitors (VIP), featuring an elegant design and a calm atmosphere. It is used to welcome delegations, hold meetings and official gatherings, and sign memoranda of cooperation, reflecting the distinguished image of the Buraimi Science and Innovation Center.",
    "_src": {
     "desc": "قاعة استقبال مخصّصة لكبار الضيوف والزوار الرسميين (VIP)، تتميّز بتصميم أنيق وأجواء هادئة، وتُستخدم لاستقبال الوفود وعقد الاجتماعات واللقاءات الرسمية وتوقيع مذكرات التعاون، بما يعكس الصورة المشرّفة لمركز البريمي للعلوم والابتكار.",
@@ -160,6 +160,15 @@
   }
  ],
  "tools": [
+  {
+   "id": "n1czqff",
+   "title_ar": "حقيبة الطاقة المتجددة",
+   "title_en": "Renewable Energy Kit",
+   "desc_ar": "مجموعة تعليمية مخصصة لتعليم الطلبة أساسيات العلوم والهندسة بطريقة عملية وممتعة، وتحتوي على قطع ليغو ومحركات وأجزاء ميكانيكية تساعد على بناء نماذج مختلفة لفهم كيفية عمل الآلات البسيطة والآلات المزودة بالطاقة.",
+   "qty": "",
+   "feat_ar": "",
+   "img": "images/8179c05c181aa8e3e7ca70b5244d3e53.jpg"
+  },
   {
    "id": "i4530e3",
    "title_ar": "حقيبة انترنت الأشياء",
@@ -214,12 +223,12 @@
   },
   {
    "id": "j6yxjaj",
-   "title_ar": "حقيبة تروس",
-   "title_en": "Gear Kit",
-   "desc_ar": "",
+   "title_ar": "حقيبة تروس في عالم الإلكترونيات",
+   "title_en": "Gear Kit in the World of Electronics",
+   "desc_ar": "حقيبة تعليمية تضم تروساً ومحاور وبكرات وقطع تركيب، يبني بها الطلبة نماذج ميكانيكية متحركة. يتعرّفون من خلالها على مبادئ الآلات البسيطة وانتقال الحركة والقوة، فتنمّي لديهم مهارات التفكير الهندسي والإبداع.",
    "qty": "",
    "feat_ar": "",
-   "img": ""
+   "img": "images/ba773f789335d62769ce36250a9a4a6f.jpg"
   },
   {
    "id": "4c2jeef",
@@ -324,19 +333,23 @@
   "sch": 0,
   "gov": 0,
   "priv": 0,
-  "projExtra": 0
+  "projExtra": 0,
+  "awdExtra": 0
  },
  "settings": {
-  "bookUrl": "",
+  "bookUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdtZb_hKDXLEOT6tZm-880FvL0E7DFigfrgr71lXlVbkHJd0Q/viewform?usp=header",
   "borrowUrl": "https://docs.google.com/forms/d/e/1FAIpQLScGulOv6Z53xMmCnQOlRnB4v3mBatsucLHD2y8F3Dt_jELbWw/viewform",
-  "sheetId": "1ItMWrM4Nv6Qd0RjsBano54kpRTRcSUrEZPw_2Pr_1Zc"
+  "sheetId": "1ItMWrM4Nv6Qd0RjsBano54kpRTRcSUrEZPw_2Pr_1Zc",
+  "wsSteps": "",
+  "wsQr": "",
+  "wsUrl": ""
  },
  "sheet": {
-  "benef": 1985,
+  "benef": 2015,
   "sch": 31,
   "gov": 3,
   "priv": 0,
-  "at": 1796181742840
+  "at": 1796195879320
  },
  "workshops": []
 }
