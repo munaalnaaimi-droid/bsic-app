@@ -1,6 +1,6 @@
 {
- "rev": 112,
- "updated": 1796277582585,
+ "rev": 114,
+ "updated": 1796278171411,
  "sections": {
   "innovation": {
    "projects": [
@@ -28,7 +28,25 @@
    ]
   },
   "ai": {
-   "projects": [],
+   "projects": [
+    {
+     "id": "ncijfi6",
+     "imgs": [
+      "images/6142ccffd049581af1e64856fc1ffaed.jpg",
+      "images/ad8b5db6accfe87578ecb2cb2e008921.jpg",
+      "images/503b0d4f1e3d93526e59d1d60e182f35.jpg",
+      "images/270590655a684ae1fab00c5f7edb6a4e.jpg",
+      "images/5a4c4beeffcead26c2e3e0a224f62af8.jpg",
+      "images/95d906a20b0bcce89bf3581083b09578.jpg",
+      "images/81b6cdaaed61501943cbf6cbb2de4557.jpg",
+      "images/1f6952d96b1b8ee42934b7095671a5a3.jpg",
+      "images/903e60d6c54a9d448d635a446249a443.jpg",
+      "images/aec33fcf43766fea3bf2f6914d1966a1.jpg",
+      "images/142dfaaee1470540ea7d212e003f8230.jpg"
+     ],
+     "img": "images/6142ccffd049581af1e64856fc1ffaed.jpg"
+    }
+   ],
    "competitions": [
     {
      "id": "k08qyi7",
@@ -368,5 +386,10 @@
   "priv": 0,
   "at": 1796267824395
  },
- "workshops": []
+ "workshops": [
+  {
+   "id": "ir05kmg",
+   "img": ""
+  }
+ ]
 }
