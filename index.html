@@ -429,7 +429,7 @@ function awClass(a){a=(a||'').toLowerCase();return /الأول|ذهب|first|gold
 function secHTML(s){const S=D.sections[s.k],ps=S.projects.filter(match).filter(p=>editing||pImgs(p).length||L(p,'title')||p.desc_ar),open=showAll[s.k];
  const yrs=YEARS();const yf=S.yf||'';
  const lf=S.lf||'';const cs=S.competitions.filter(c=>match(c)&&(!yf||yrN(c.year)===yf)).sort((a,b)=>yrN(b.year).localeCompare(yrN(a.year)));
- return `<section class="sec" id="${s.k}"><div class="sh"><div><h3><i style="background:${s.c}"></i>${esc(t(s.k))}</h3><p class="sub">${esc(t(s.k+'Sub'))}</p></div>
+ return `<section class="sec" id="${s.k}"><div class="sh"><div><h3><i style="background:${s.c}"></i>${esc(t(s.k))}</h3></div>
  <div class="row"><button class="btn p sm eonly" data-add="project" data-s="${s.k}">＋ ${esc(t('addProject'))}</button>${ps.length>1?`<button class="lnk" data-all="${s.k}">${esc(t(open?'less':'viewAll'))}</button>`:''}</div></div>
  ${ciHTML(s)}<div class="sb"><div class="rail${open?' all':''}">${ps.length?ps.map(p=>`<div class="pc${(L(p,'title')||p.desc_ar)?'':' pho'}" role="button" tabindex="0" data-open="${s.k}|${esc(p.id)}">${galHTML(pImgs(p),img(p,s.col))}${(L(p,'title')||p.desc_ar)?'<span class="ov"></span>':''}
  ${editing?`<span class="ed"><span data-edit="project|${s.k}|${esc(p.id)}" title="${esc(t('edit'))}">✎</span></span>`:''}
