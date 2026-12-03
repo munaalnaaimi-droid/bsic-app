@@ -1,6 +1,6 @@
 {
- "rev": 115,
- "updated": 1796278579011,
+ "rev": 116,
+ "updated": 1796279950126,
  "sections": {
   "innovation": {
    "projects": [
@@ -349,7 +349,7 @@
    "id": "t3",
    "title_ar": "حقيبة روبوت vex go",
    "title_en": "VEX GO Robot Kit",
-   "desc_ar": "نبذة عن الجهاز واستخداماتهحقيبة روبوتات تعليمية مخصّصة لطلبة المرحلة الأساسية الأولى، تضم وحدة تحكم ذكية ومحركات ومستشعرات للون والمسافة والصدمات، مع قطع بناء ملوّنة سهلة التركيب.",
+   "desc_ar": "حقيبة الروبوتات التعليمية المخصّصة لطلبة المرحلة الأساسية الأولى، وتضم وحدة تحكم ذكية ومحركات ومستشعرات للون والمسافة والصدمات، مع قطع بناء ملوّنة سهلة التركيب.",
    "desc_en": "About the device and its uses: A robotics educational kit designed for students in the first cycle of basic education, including a smart hub, motors, and sensors for color, distance, and impact, with colorful, easy-to-assemble building elements.",
    "qty": "",
    "feat_ar": "",
