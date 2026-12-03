@@ -1,6 +1,6 @@
 {
- "rev": 114,
- "updated": 1796278171411,
+ "rev": 115,
+ "updated": 1796278579011,
  "sections": {
   "innovation": {
    "projects": [
@@ -388,8 +388,17 @@
  },
  "workshops": [
   {
-   "id": "ir05kmg",
-   "img": ""
+   "id": "8rgpdx8",
+   "imgs": [
+    "images/ea42ba872aaa2c0a6fbf6a45947323b7.jpg",
+    "images/8cfb30630eafeab3d06f5646bc21e46b.jpg",
+    "images/335294787c2da3d16b5f12b05d9b864e.jpg",
+    "images/0ad85ca95bb9e66aeff4998459f4ea9c.jpg",
+    "images/18deb40f9337da1c1ce02b19bf8d7f0f.jpg",
+    "images/8370908beb39e7e2934576c2add00640.jpg",
+    "images/f2d9531f84dbcb1f1ad82a7936d60ec3.jpg"
+   ],
+   "img": "images/ea42ba872aaa2c0a6fbf6a45947323b7.jpg"
   }
  ]
 }
