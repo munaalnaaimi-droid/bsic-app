@@ -3,16 +3,7 @@
  "updated": 1796267824396,
  "sections": {
   "innovation": {
-   "projects": [
-    {
-     "id": "7mn106h",
-     "title_ar": "",
-     "title_en": "",
-     "desc_ar": "",
-     "date": "",
-     "img": ""
-    }
-   ],
+   "projects": [],
    "competitions": [
     {
      "id": "dgyl523",
@@ -26,16 +17,7 @@
    ]
   },
   "ai": {
-   "projects": [
-    {
-     "id": "8rd5iug",
-     "title_ar": "",
-     "title_en": "",
-     "desc_ar": "",
-     "date": "",
-     "img": ""
-    }
-   ],
+   "projects": [],
    "competitions": [
     {
      "id": "k08qyi7",
