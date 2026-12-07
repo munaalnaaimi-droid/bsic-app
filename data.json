@@ -1,6 +1,6 @@
 {
- "rev": 116,
- "updated": 1796279950126,
+ "rev": 117,
+ "updated": 1796287609490,
  "sections": {
   "innovation": {
    "projects": [
@@ -364,7 +364,7 @@
   "benef": 0,
   "pat": 0,
   "ip": 0,
-  "mou": 0,
+  "mou": 2,
   "sch": 0,
   "gov": 0,
   "priv": 0,
