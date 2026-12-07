@@ -1,6 +1,6 @@
 {
- "rev": 117,
- "updated": 1796287609490,
+ "rev": 119,
+ "updated": 1796617510946,
  "sections": {
   "innovation": {
    "projects": [
@@ -16,6 +16,15 @@
     }
    ],
    "competitions": [
+    {
+     "id": "ydglo23",
+     "name_ar": "المركز الثالث",
+     "project_ar": "مدرسة عزان بن قيس (٩-١٢)",
+     "level": "nat",
+     "year": "2026-2027",
+     "desc_ar": "",
+     "img": "images/cb85774549b07201dd4e4d4c3c929372.jpg"
+    },
     {
      "id": "dgyl523",
      "name_ar": "الابتكارات العلمية - مجال تقنية المعلومات",
@@ -48,6 +57,15 @@
     }
    ],
    "competitions": [
+    {
+     "id": "w8wpnja",
+     "name_ar": "الطائرات بلا طيار",
+     "project_ar": "مدرسة حفصة بنت سيرين (٥-٨)",
+     "level": "nat",
+     "year": "2026-2027",
+     "desc_ar": "",
+     "img": "images/d6e9eca14c86e712710f0ab402e51c64.jpg"
+    },
     {
      "id": "k08qyi7",
      "name_ar": "مسابقات الطائرات بلا طيار",
