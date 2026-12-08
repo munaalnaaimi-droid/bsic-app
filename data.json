@@ -1,6 +1,6 @@
 {
- "rev": 136,
- "updated": 1796718034099,
+ "rev": 138,
+ "updated": 1796746151965,
  "sections": {
   "innovation": {
    "projects": [
@@ -72,12 +72,14 @@
     },
     {
      "id": "1d1nytt",
-     "name_ar": "مسابقة NXplorers - فئة Juniors",
+     "name_ar": "مسابقة Shell NXplorers - فئة Juniors",
      "project_ar": "الطلبة: سيف عامر النعيمي، وسالم عادل المقبالي، ومحمد عبدالله الخنبشي، وسعود عبدالعزيز النقبي ، إشراف الأستاذ: عبدالعزيز الحاتمي من مدرسة الفاروق للتعليم الأساسي (٥-٨)",
      "level": "nat",
      "year": "2025-2026",
      "desc_ar": "",
-     "img": "images/58f56868bdbb8dc81318cb116851a271.jpg"
+     "img": "images/58f56868bdbb8dc81318cb116851a271.jpg",
+     "schools_ar": "",
+     "rank": ""
     },
     {
      "id": "ydglo23",
@@ -179,12 +181,14 @@
     },
     {
      "id": "eqf73gl",
-     "name_ar": "مسابقات الطائرات بلا طيار في الأولمبياد الوطني للابتكارات العلمية والروبوت والذكاء الاصطناعي",
+     "name_ar": "مسابقات الطائرات بلا طيار",
      "project_ar": "مدرسة السنينة للتعليم الأساسي (١-١٢)",
      "level": "nat",
      "year": "2023-2024",
      "desc_ar": "",
-     "img": "images/adfac38b6516a0a341252a9f0e9725f0.jpg"
+     "img": "images/adfac38b6516a0a341252a9f0e9725f0.jpg",
+     "schools_ar": "",
+     "rank": ""
     }
    ]
   }
