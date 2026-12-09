@@ -393,7 +393,7 @@ function sheetStats(values){
 }
 
 const LEVELS=[['gov','#1e8a4a'],['nat','#D7261E'],['intl','#1E63D6'],['wld','#B07A00']];
-const curAY=()=>{const d=new Date(),s=d.getFullYear()-(d.getMonth()<7?1:0);return s+'-'+(s+1)};const YEARS=()=>{const e=Math.max(+curAY().slice(0,4)+2,2026),o=[];for(let y=e;y>=2021;y--)o.push(y+'-'+(y+1));return o};const yrN=y=>{y=String(y||'');return /^\d{4}$/.test(y)?(+y-1)+'-'+y:y};
+const curAY=()=>{const d=new Date(),s=d.getFullYear()-(d.getMonth()<7?1:0);return s+'-'+(s+1)};const YEARS=()=>{const e=Math.max(+curAY().slice(0,4)+5,2026),o=[];for(let y=e;y>=2021;y--)o.push(y+'-'+(y+1));return o};const yrN=y=>{y=String(y||'');return /^\d{4}$/.test(y)?(+y-1)+'-'+y:y};
 const WT={robot:['الروبوت','Robotics'],vr:['نظارات الواقع الافتراضي','Virtual reality (VR) headsets'],drone:['الطائرات بدون طيار','Drones'],print3d:['الطابعة ثلاثية الأبعاد','3D printing']};
 function grTxt(g){const a=String(g||'').split(',').map(Number).filter(Boolean).sort((x,y)=>x-y);if(!a.length)return'';const r=[];let s0=a[0],p=a[0];for(const x of a.slice(1).concat([0])){if(x===p+1){p=x;continue}r.push(s0===p?String(s0):s0+'–'+p);s0=p=x}return r.join('، ')}
 
