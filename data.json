@@ -1,6 +1,6 @@
 {
- "rev": 156,
- "updated": 1796797221866,
+ "rev": 167,
+ "updated": 1796804492494,
  "sections": {
   "innovation": {
    "projects": [
@@ -16,6 +16,50 @@
     }
    ],
    "competitions": [
+    {
+     "id": "ram9sod",
+     "name_ar": "الأولمبياد العلمي لمادة الرياضيات",
+     "project_ar": "الطالبة: سارة جاسم الكلباني",
+     "schools_ar": "مدرسة حفيت للتعليم الأساسي (1-12)",
+     "rank": "3",
+     "level": "intl",
+     "year": "2023-2024",
+     "desc_ar": "",
+     "img": "images/c5042eaaa0ce14dcb939d5d02a5ceca7.jpg"
+    },
+    {
+     "id": "a33plk2",
+     "name_ar": "الأولمبياد العلمي الوطني للناشئين لمادة العلوم",
+     "project_ar": "الطالبيتن: عائشة أحمد المقبالي وضي خالد الشملي",
+     "schools_ar": "مدرسة السلطنة (٩-١٢)",
+     "rank": "",
+     "level": "nat",
+     "year": "2024-2025",
+     "desc_ar": "",
+     "img": "images/83def964dc4663e14509b33ef7d59eea.jpg"
+    },
+    {
+     "id": "9edkgv8",
+     "name_ar": "أولمبياد الرياضيات العالمي - جمهورية روسيا",
+     "project_ar": "الطالب: أحمد خليفة الشامسي",
+     "schools_ar": "مدرسة عزان بن قيس للتعليم الأساسي (٩-١٢)",
+     "rank": "",
+     "level": "wld",
+     "year": "2021-2022",
+     "desc_ar": "",
+     "img": "images/928098072a821030edc67ae2a3c507d4.jpg"
+    },
+    {
+     "id": "y5pz0it",
+     "name_ar": "مسابقة أولمبياد الفيزياء - المملكة العربية السعودية",
+     "project_ar": "الطالبة: الهنوف أحمد العيسائي",
+     "schools_ar": "مدرسة آمنة بنت الإمام جابر بن زيد (٩-١٢)",
+     "rank": "",
+     "level": "intl",
+     "year": "2022-2023",
+     "desc_ar": "",
+     "img": "images/02219fe5198a09c999aefbf4d7190c1a.jpg"
+    },
     {
      "id": "l1g70ky",
      "name_ar": "أولمبياد الفرغاني الدولي للفيزياء",
@@ -147,6 +191,50 @@
     }
    ],
    "competitions": [
+    {
+     "id": "wo98p1m",
+     "name_ar": "مسابقة VEX IQ للروبوتات",
+     "project_ar": "",
+     "schools_ar": "مدرسة السلطنة (٩-١٢)",
+     "rank": "4",
+     "level": "gov",
+     "year": "2025-2026",
+     "desc_ar": "",
+     "img": "images/1914b468d657b8d0cd71b037cbbc46a7.jpg"
+    },
+    {
+     "id": "f4fjlp3",
+     "name_ar": "مسابقة VEX IQ للروبوتات",
+     "project_ar": "",
+     "schools_ar": "مدرسة ميمونة بنت الحارث للتعليم الأساسي (٥-٨)",
+     "rank": "3",
+     "level": "gov",
+     "year": "2025-2026",
+     "desc_ar": "",
+     "img": "images/0d7c89d40eb90194c8e3141062eca38b.jpg"
+    },
+    {
+     "id": "uocx7f6",
+     "name_ar": "مسابقة VEX IQ للروبوتات",
+     "project_ar": "",
+     "schools_ar": "مدرسة حفصة بنت سيرين للتعليم الأساسي (٥-٨)",
+     "rank": "2",
+     "level": "gov",
+     "year": "2025-2026",
+     "desc_ar": "",
+     "img": "images/7d4184f0719482d1dfb94391fd724658.jpg"
+    },
+    {
+     "id": "zbtu1t6",
+     "name_ar": "مسابقة VEX IQ للروبوتات",
+     "project_ar": "",
+     "schools_ar": "مدرسة عزان بن قيس (٩-١٢)",
+     "rank": "1",
+     "level": "gov",
+     "year": "2025-2026",
+     "desc_ar": "",
+     "img": "images/b8478baee6fdebd9ea2d701cff50dbea.jpg"
+    },
     {
      "id": "hcm72yk",
      "name_ar": "مسابقة التطبيقات المعززة بالذكاء الاصطناعي - جائزة التطبيق الواعد",
