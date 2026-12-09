@@ -1,6 +1,6 @@
 {
- "rev": 153,
- "updated": 1796794783886,
+ "rev": 154,
+ "updated": 1796795799083,
  "sections": {
   "innovation": {
    "projects": [
@@ -16,6 +16,17 @@
     }
    ],
    "competitions": [
+    {
+     "id": "3exp4i6",
+     "name_ar": "مسابقة Shell NXploreres - فئة Senior",
+     "project_ar": "الطلبة: سالم الغافري، وطلال السعيدي، وعبدالعزيز العلوي، ومحمد نادر، ونور القبيسي",
+     "schools_ar": "مدرسة السلطان قابوس للتعليم الأساسي (٩-١٢)",
+     "rank": "5",
+     "level": "nat",
+     "year": "2022-2023",
+     "desc_ar": "",
+     "img": "images/f3328ac26875be39494b5e5bb03e4fc9.jpg"
+    },
     {
      "id": "5tzg4wx",
      "name_ar": "مسابقة Shell NXplorer- فئتي Junior's و Senior's",
