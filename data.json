@@ -1,6 +1,6 @@
 {
- "rev": 154,
- "updated": 1796795799083,
+ "rev": 156,
+ "updated": 1796797221866,
  "sections": {
   "innovation": {
    "projects": [
@@ -16,6 +16,17 @@
     }
    ],
    "competitions": [
+    {
+     "id": "l1g70ky",
+     "name_ar": "أولمبياد الفرغاني الدولي للفيزياء",
+     "project_ar": "الطالبة: الهنوف أحمد العيسائي",
+     "schools_ar": "مدرسة آمنة بنت الإمام جابر بن زيد (٩-١٢)",
+     "rank": "",
+     "level": "intl",
+     "year": "2021-2022",
+     "desc_ar": "",
+     "img": "images/1eaac911b1a92f81f255f6d71460ab8f.jpg"
+    },
     {
      "id": "3exp4i6",
      "name_ar": "مسابقة Shell NXploreres - فئة Senior",
@@ -136,6 +147,17 @@
     }
    ],
    "competitions": [
+    {
+     "id": "hcm72yk",
+     "name_ar": "مسابقة التطبيقات المعززة بالذكاء الاصطناعي - جائزة التطبيق الواعد",
+     "project_ar": "الطالبتين: عائشة أحمد العلوي، وريناد خالد العامري",
+     "schools_ar": "مدرسة آمنة بنت الإمام جابر بن زيد (٩-١٢)",
+     "rank": "0",
+     "level": "nat",
+     "year": "2025-2026",
+     "desc_ar": "",
+     "img": "images/e8e5f40aae580cb9fef191f50af5ffc2.jpg"
+    },
     {
      "id": "b4up4rs",
      "name_ar": "مسابقة الطائرات بلا طيار",
