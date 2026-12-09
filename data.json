@@ -1,6 +1,6 @@
 {
- "rev": 138,
- "updated": 1796746151965,
+ "rev": 153,
+ "updated": 1796794783886,
  "sections": {
   "innovation": {
    "projects": [
@@ -125,6 +125,94 @@
     }
    ],
    "competitions": [
+    {
+     "id": "b4up4rs",
+     "name_ar": "مسابقة الطائرات بلا طيار",
+     "project_ar": "الطالبين: محمد سلطان العلوي، وشهاب هيثم البادي",
+     "schools_ar": "مدرسة السنينة للتعليم الأساسي (١-١٢)",
+     "rank": "",
+     "level": "nat",
+     "year": "2023-2024",
+     "desc_ar": "",
+     "img": "images/469937d8c693ef6223a4c34a172fb32c.jpg"
+    },
+    {
+     "id": "sz5rt9s",
+     "name_ar": "مسابقة الروبوت - الفئة الثالثة",
+     "project_ar": "الطالبتين: المها حميد العلوي، وريما هلال الشامسي",
+     "schools_ar": "مدرسة آمنة بنت الإمام جابر بن زيد (٩-١٢)",
+     "rank": "",
+     "level": "nat",
+     "year": "2023-2024",
+     "desc_ar": "",
+     "img": "images/7b4ca7938a324eccb41c403c9e37c722.jpg"
+    },
+    {
+     "id": "apfws9v",
+     "name_ar": "مسابقة الروبوت - الفئة الثانية",
+     "project_ar": "الطالبتين: مريم سالم الكندي، وديمه أحمد العيسائي",
+     "schools_ar": "مدرسة ميمونة بنت الحارث (٥-٨)",
+     "rank": "",
+     "level": "nat",
+     "year": "2023-2024",
+     "desc_ar": "",
+     "img": "images/2e3a873f05fef9f5d53d1df161361276.jpg"
+    },
+    {
+     "id": "v0igwd3",
+     "name_ar": "مسابقة الروبوت - الفئة الأولى",
+     "project_ar": "الطالبين: عبد الرحمن جاسم الكلباني، وعمار مبارك النعيمي",
+     "schools_ar": "مدرسة حفيت للتعليم الأساسي (١-١٢)",
+     "rank": "",
+     "level": "nat",
+     "year": "2023-2024",
+     "desc_ar": "",
+     "img": "images/483142e61ac357907aba75501f6fdef4.jpg"
+    },
+    {
+     "id": "3cxvb3n",
+     "name_ar": "مسابقة الروبوت - الفئة الثالثة",
+     "project_ar": "",
+     "schools_ar": "",
+     "rank": "",
+     "level": "gov",
+     "year": "2026-2027",
+     "desc_ar": "",
+     "img": "images/72084faa573b63098f5268ef88851fb5.jpg"
+    },
+    {
+     "id": "mwp2byz",
+     "name_ar": "مسابقة الروبوت - الفئة الأولى",
+     "project_ar": "",
+     "schools_ar": "",
+     "rank": "",
+     "level": "gov",
+     "year": "2026-2027",
+     "desc_ar": "",
+     "img": "images/f84bf201ea8e3209be1228d5ba3f563d.jpg"
+    },
+    {
+     "id": "9ltd657",
+     "name_ar": "مسابقة الروبوت - الفئة الثانية",
+     "project_ar": "",
+     "schools_ar": "",
+     "rank": "",
+     "level": "gov",
+     "year": "2026-2027",
+     "desc_ar": "",
+     "img": "images/aaf0f7b079465cc739a9348682d4d19d.jpg"
+    },
+    {
+     "id": "1leo9ng",
+     "name_ar": "مسابقة الطائرات بلا طيار",
+     "project_ar": "",
+     "schools_ar": "",
+     "rank": "0",
+     "level": "gov",
+     "year": "2026-2027",
+     "desc_ar": "",
+     "img": "images/b27411293e542eda024de4569618eb69.jpg"
+    },
     {
      "id": "zo1hu19",
      "name_ar": "بطولة المحامد الوطنية للروبوت (VEX GO)",
